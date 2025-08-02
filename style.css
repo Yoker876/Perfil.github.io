@@ -1,0 +1,73 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header img {
+  width: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+h1 {
+  margin: 10px 0 5px;
+}
+
+.info {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 18px;
+}
+
+.galeria-container {
+  overflow: hidden;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.galeria {
+  display: flex;
+  transition: transform 1s ease-in-out;
+  width: max-content;
+}
+
+.galeria img {
+  width: 1000px;
+  max-width: 100%;
+  border-radius: 10px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contacto {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.redes {
+  margin-top: 15px;
+}
+
+.redes a {
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 24px;
+  color: #007bff;
+}
+
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

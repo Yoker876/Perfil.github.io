@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Presentación Personal</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <header>
+    <img src="imagenes/OIP (1).jpeg" alt="Foto de perfil">
+    <h1>Alex Torres</h1>
+    <p>💼 Remodelación y Limpieza de Hogares</p>
+  </header>
+
+  <section class="info">
+    <p>🔧 Incluye: soldadura, plomería, electricidad, limpieza general ¡y mucho más!</p>
+    <p>📞 ¿Quieres saber más?</p>
+    <p>⬇️ Abajo encontrarás mi número de contacto y enlaces a mis redes sociales.
+¡Contáctame y transforma tu espacio hoy mismo!</p>
+  </section>
+
+  <section class="galeria-multiple">
+    <div class="trabajo">
+  <h2>Trabajo 1</h2>
+  <div class="carrusel carrusel-pequeno" id="trabajo1">
+    <img src="https://carpinteriasenmexico.com/wp-content/uploads/2024/04/Carpinteria-don-juan.webp" alt="Carpintería 1">
+    <img src="imagenes/OIP.jpeg" alt="Carpintería 2">
+    <img src="imagenes/carp - copia.jpeg" alt="Carpintería 3">
+    <img src="https://via.placeholder.com/800x400?text=T1+Imagen+4" alt="Carpintería 4">
+    <img src="https://via.placeholder.com/800x400?text=T1+Imagen+5" alt="Carpintería 5">
+  </div>
+</div>
+
+
+    <div class="trabajo">
+      <h2>Trabajo 2</h2>
+      <div class="carrusel" id="trabajo2">
+        <img src="https://via.placeholder.com/800x400?text=T2+Imagen+1">
+        <img src="https://via.placeholder.com/800x400?text=T2+Imagen+2">
+        <img src="https://via.placeholder.com/800x400?text=T2+Imagen+3">
+        <img src="https://via.placeholder.com/800x400?text=T2+Imagen+4">
+        <img src="https://via.placeholder.com/800x400?text=T2+Imagen+5">
+      </div>
+    </div>
+
+    <div class="trabajo">
+      <h2>Trabajo 3</h2>
+      <div class="carrusel" id="trabajo3">
+        <img src="https://via.placeholder.com/800x400?text=T3+Imagen+1">
+        <img src="https://via.placeholder.com/800x400?text=T3+Imagen+2">
+        <img src="https://via.placeholder.com/800x400?text=T3+Imagen+3">
+        <img src="https://via.placeholder.com/800x400?text=T3+Imagen+4">
+        <img src="https://via.placeholder.com/800x400?text=T3+Imagen+5">
+      </div>
+    </div>
+
+    <div class="trabajo">
+      <h2>Trabajo 4</h2>
+      <div class="carrusel" id="trabajo4">
+        <img src="https://via.placeholder.com/800x400?text=T4+Imagen+1">
+        <img src="https://via.placeholder.com/800x400?text=T4+Imagen+2">
+        <img src="https://via.placeholder.com/800x400?text=T4+Imagen+3">
+        <img src="https://via.placeholder.com/800x400?text=T4+Imagen+4">
+        <img src="https://via.placeholder.com/800x400?text=T4+Imagen+5">
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <p>Teléfono: <strong>+52 993 300 9709</strong></p>
+    <div class="redes">
+      <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5215512345678" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Alex Torres | Todos los derechos reservados.
+  </footer>
+
+  <script>
+    // Carruseles individuales
+    function iniciarCarrusel(id) {
+      const carrusel = document.getElementById(id);
+      let index = 0;
+      const interval = 3000;
+      const total = carrusel.children.length;
+
+      setInterval(() => {
+        for (let i = 0; i < total; i++) {
+          carrusel.children[i].style.transform = `translateX(-${index * 100}%)`;
+        }
+        index = (index + 1) % total;
+      }, interval);
+    }
+
+    iniciarCarrusel("trabajo1");
+    iniciarCarrusel("trabajo2");
+    iniciarCarrusel("trabajo3");
+    iniciarCarrusel("trabajo4");
+  </script>
+
+</body>
+</html>

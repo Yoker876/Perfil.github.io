@@ -1,0 +1,98 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header img {
+  width: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+h1 {
+  margin: 10px 0 5px;
+}
+
+.info {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 18px;
+}
+
+.galeria-multiple {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.trabajo {
+  margin-bottom: 40px;
+}
+
+.trabajo h2 {
+  text-align: center;
+  color: #000000;
+}
+
+.carrusel {
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  transition: transform 1s ease-in-out;
+}
+
+.carrusel img {
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contacto {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.redes {
+  margin-top: 15px;
+}
+
+.redes a {
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 24px;
+  color: #000000;
+}
+
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+.carrusel-pequeno {
+  width: 90%;
+  max-width: 350px;
+  overflow: hidden;
+  margin: 0 auto;
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.carrusel-pequeno img {
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
